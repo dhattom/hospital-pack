@@ -16,7 +16,8 @@ Arquivo interno, para o Claude retomar o projeto. **Não vai para o comprador.**
 - Ordem: 1) quarto de amostra; 2) térreo, 2º andar e área externa; 3) testes no Studio (circulação, desempenho, celular); 4) guia, capa, vídeo e página.
 
 ## Situação
-- Prédio e trailer aprovados; guias, imagens e `.zip` prontos. **Nada publicado.** "Uso aberto" não foi pedido nem ligado.
+- Prédio e trailer aprovados; guias, imagens e `.zip` prontos.
+- **Enviado à ClearlyDev em 2026-12-13 (informado pelo usuário): o `.zip` com o `.rbxm`. Está em revisão.** "Uso aberto" foi ligado pelo usuário, irreversível. Confirmar o que foi enviado e a declaração de uso de IA.
 - Lotes 1 e 2 já enviados à conta: **não reenviar**.
 - Estilo do quarto de amostra aprovado em 2026-12-12.
 - Ideia: texturas próprias de piso e forro (seria o lote 3, pedir autorização).
