@@ -1,0 +1,36 @@
+HOSPITAL AMERICANO PARA ROBLOX - LICENÇA DE USO
+Versão 1.0
+
+Licenciante: Dankey Studios
+Produto: Hospital americano para Roblox, "Ridgeview Medical Center" (prédio, modelos 3D, scripts, arquivos .rbxm e FBX, texturas, imagens e guias)
+
+1. O QUE VOCÊ PODE FAZER
+Ao comprar o produto, você recebe uma licença não exclusiva, mundial e sem prazo para:
+  a) usar os modelos em quantos projetos quiser, gratuitos ou comerciais, incluindo jogos no Roblox e em outras plataformas;
+  b) modificar, recortar, recolorir e combinar os modelos com outros conteúdos;
+  c) enviar as malhas e modelos à sua conta ou grupo do Roblox para usar nos seus próprios jogos;
+  d) compartilhar os arquivos com as pessoas da sua equipe que trabalham no mesmo projeto.
+Não é obrigatório dar crédito, mas é bem-vindo.
+
+2. O QUE VOCÊ NÃO PODE FAZER
+  a) Revender, redistribuir, sublicenciar ou dar os arquivos, originais ou modificados, como modelos avulsos, packs, kits ou templates.
+  b) Publicar os modelos, originais ou modificados, na Creator Store (Toolbox) do Roblox ou em qualquer loja ou site de assets, de graça ou pagos.
+  c) Marcar os modelos ou malhas como públicos ou de "Uso aberto" no Roblox de modo que outras pessoas possam pegá-los fora do seu jogo.
+  d) Usar os arquivos para treinar ou ajustar modelos de inteligência artificial.
+  e) Dizer que é o autor dos modelos originais.
+Usar os modelos dentro de um jogo publicado é permitido, mesmo que um jogador consiga copiar a geometria pelo jogo. O que é proibido é distribuir os arquivos como assets.
+
+3. PROPRIEDADE
+O licenciante continua dono dos direitos sobre os modelos. Você compra o direito de uso descrito acima, e não os direitos autorais.
+
+4. GARANTIA
+O produto é fornecido "como está". O licenciante não garante que funcione em todas as versões futuras do Roblox Studio ou de outros programas e não se responsabiliza por danos causados pelo uso.
+
+5. ENCERRAMENTO
+A licença termina automaticamente se você descumprir estes termos. Projetos já publicados dentro das regras continuam permitidos.
+
+6. IDIOMAS E FORO
+Esta licença existe em português e em inglês, com o mesmo conteúdo. As duas versões têm o mesmo valor e devem ser lidas em conjunto.
+Esta licença é regida pelas leis da província de Ontário e pelas leis federais do Canadá aplicáveis. Os tribunais de Ottawa, Ontário, Canadá, são competentes para resolver qualquer disputa, sem prejuízo dos direitos que a lei do país do comprador garanta a ele como consumidor.
+
+Dúvidas: danilosouzpx@outlook.com

@@ -1,0 +1,11 @@
+# Configuração local do Obsidian e do plugin do Claude
+.obsidian/
+.claudian/
+Projeto Blender/.obsidian/
+
+# Backups automáticos do Blender
+*.blend1
+
+# Saídas geradas
+dist/
+*.zip

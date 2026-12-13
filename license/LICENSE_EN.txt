@@ -1,0 +1,36 @@
+AMERICAN HOSPITAL FOR ROBLOX - LICENSE
+Version 1.0
+
+Licensor: Dankey Studios
+Product: American Hospital for Roblox, "Ridgeview Medical Center" (building, 3D models, scripts, .rbxm and FBX files, textures, images and guides)
+
+1. WHAT YOU CAN DO
+By purchasing the product you receive a non-exclusive, worldwide, perpetual license to:
+  a) use the models in any number of free or commercial projects, including Roblox experiences and games on other platforms;
+  b) modify, cut, recolor and combine the models with other content;
+  c) upload the meshes and models to your own Roblox account or group for use in your own experiences;
+  d) share the files with members of your team working on the same project.
+Credit is not required, but appreciated.
+
+2. WHAT YOU CANNOT DO
+  a) Resell, redistribute, sublicense or give away the files, original or modified, as standalone models, packs, kits or templates.
+  b) Publish the models, original or modified, on the Roblox Creator Store (Toolbox) or on any asset store or website, free or paid.
+  c) Mark the models or meshes as public or "Open Use" on Roblox in a way that lets others take them outside your experience.
+  d) Use the files to train or fine-tune artificial intelligence models.
+  e) Claim authorship of the original models.
+Using the models inside a published experience is allowed, even if a player can copy the geometry from the game. Distributing the files as assets is what is forbidden.
+
+3. OWNERSHIP
+The licensor keeps all rights to the models. You are buying the usage rights described above, not the copyright.
+
+4. WARRANTY
+The product is provided "as is". The licensor does not guarantee compatibility with every future version of Roblox Studio or other software and is not liable for damages arising from its use.
+
+5. TERMINATION
+This license ends automatically if you breach these terms. Projects already published in compliance remain allowed.
+
+6. LANGUAGES AND JURISDICTION
+This license exists in Portuguese and English with the same content. Both versions are equally authoritative and must be read together.
+This license is governed by the laws of the Province of Ontario and the federal laws of Canada applicable therein. The courts of Ottawa, Ontario, Canada, have jurisdiction over any dispute, without prejudice to any consumer rights the buyer has under the law of their own country.
+
+Questions: danilosouzpx@outlook.com

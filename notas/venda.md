@@ -1,0 +1,8 @@
+# Material de venda
+
+- **Material de venda pronto (2026-12-12), nada publicado:**
+  - `export/RidgeviewHospital.rbxm` (156 KB): feito de `workspace.Hospital` pelo SerializationService, buscado em base64, hash conferido e reaberto no Studio (refeito em 2026-12-13 com a correção do elevador). Refazer sempre que o prédio ou um script mudar.
+  - `python scripts/make_docs.py`: imagens em `promo/` a partir das capturas em `promo/raw/` (1247 x 764, feitas com o jogo rodando e `settings().Rendering.QualityLevel = Level21`, bem melhores que as do modo de edição) e guias PT e EN em `guide/`. Depois de capturar, voltar o QualityLevel para Automatic.
+  - Trailer (2026-12-12): `promo/trailer.mp4` (36 s, 1080p, 24 fps, textos em inglês, trilha lo-fi calma a 96 bpm sintetizada pelo script; versão refeita a pedido do usuário: abertura com palavras, itens numerados, cortes na batida. Aprovada em 2026-12-12. A primeira está em `promo/trailer_v1.mp4`). Montagem: `blender -b --factory-startup -P scripts/trailer_edit.py`, com os quadros de `promo/raw/trailer/` (451 MB, interno). São gravações reais do Studio (`video_capture`, até 30 s cada) em câmera lenta 4,8x: portas, elevador, cortinas, cama e WalkSpeed foram desacelerados só para gravar e restaurados depois. `scripts/trailer_frames.py` extrai os quadros em ritmo uniforme, a partir de uma tela magenta que marca o início de cada tomada.
+  - `python scripts/make_zip.py`: `dist/AmericanHospital_v1.0.zip` (13 arquivos, uns 28 MB), com checagem de nome e caminhos.
+  - Licença em `license/` (mesmos termos do pack medieval). Página e descrição em `store/hospital_page.md`, preço proposto US$ 14,99.
