@@ -1,0 +1,58 @@
+DESCRIÇÕES PARA A LOJA (ClearlyDev)
+Arquivo interno. Copie o bloco que precisar.
+
+=== 1. DESCRIÇÃO DA LOJA (campo "Store Description") ===
+
+Dankey Studios builds realistic, furnished buildings for Roblox games, ready to drop into your map. Our first release is a two-floor American hospital with working doors, elevator, curtains and beds. Each build comes with a guide in English and Portuguese.
+
+
+=== 2. DESCRIÇÃO DO PRODUTO (campo "Description") ===
+
+A furnished American hospital, ready to drop into your Roblox game. Two floors, rooftop helipad, parking lot and ambulance bay, with doors, elevator, curtains and beds that already work.
+
+GROUND FLOOR
+- Emergency entrance and waiting room
+- Lobby with reception
+- Café and pharmacy
+- Trauma room (2 bays) and treatment area (6 bays)
+- X-ray, CT scanner and control room
+- Restrooms, storage, stairs and elevator
+
+SECOND FLOOR
+- 8 patient rooms with private bathrooms
+- ICU with 6 beds
+- 2 operating rooms and 2 prep rooms
+- Nurses' station, supplies, staff room and linen room
+
+OUTSIDE
+- Helipad you can reach by stairs or elevator
+- Covered ambulance bay with 2 parked ambulances
+- 11 parking spaces, driveway, trees, street lamps and signs
+
+WHAT WORKS
+- Elevator with 3 stops: ground floor, second floor and roof
+- 52 door leaves that open and close, plus automatic glass entrances
+- 20 privacy curtains
+- 14 patient beds with adjustable backrest and height
+- Everything can also be controlled from your own scripts with attributes
+
+WHAT YOU GET
+- RidgeviewHospital.rbxm: the complete building, with collision, lights and scripts
+- Furniture, signs and outdoor models as FBX, with textures
+- PDF guides in English and Portuguese
+
+GOOD TO KNOW
+- Size: about 226 x 201 studs, including the parking lot
+- About 5,600 instances. Keep StreamingEnabled on
+- Chairs and beds have no Seat, and there are no NPCs
+- Medical machines and ambulances are decoration. The ambulances can't be driven
+- The hospital name is part of the signs. To use your own, replace the signs (explained in the guide)
+- Scripts are open and commented, with no remote loading
+
+LICENSE
+Use it in any number of your own games, free or paid. Reselling or sharing the files is not allowed, including on the Roblox Creator Store.
+
+
+=== 3. TÍTULO DO PRODUTO (campo "Name") ===
+
+American Hospital [FURNISHED] - Working Elevator, Doors & Beds
