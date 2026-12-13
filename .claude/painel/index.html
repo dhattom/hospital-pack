@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Painel dos subagentes</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #f4f6f8; margin: 0; padding: 24px; color: #1d2630; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .sub { color: #5b6773; font-size: 13px; margin-bottom: 20px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-bottom: 28px; }
+  .card { background: #fff; border-radius: 8px; padding: 14px; border-left: 5px solid #9aa5b1; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+  .card.rodando { border-left-color: #1f7ae0; }
+  .card.terminou { border-left-color: #2e9e5b; }
+  .nome { font-weight: 600; font-size: 15px; }
+  .estado { font-size: 13px; margin-top: 4px; }
+  .detalhe { color: #5b6773; font-size: 12px; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; overflow: hidden; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e6eaee; }
+  th { background: #eef1f4; font-weight: 600; }
+  .vazio { color: #5b6773; padding: 20px; text-align: center; }
+  .aviso { font-size: 12px; color: #8a5a00; margin-top: 16px; }
+</style>
+</head>
+<body>
+<h1>Painel dos subagentes</h1>
+<div class="sub">Atualiza sozinho a cada 2 segundos. Mostra quem começou e quem terminou.</div>
+
+<div id="cards" class="cards"></div>
+<table>
+  <thead><tr><th>Quando</th><th>Evento</th><th>Subagente</th><th>Sessão</th></tr></thead>
+  <tbody id="linhas"></tbody>
+</table>
+<div id="vazio" class="vazio" style="display:none">Nenhum subagente registrado ainda.</div>
+<div class="aviso">Este painel mostra o estado pelos eventos de início e fim. Não mostra a tarefa de cada subagente nem o andamento interno dele.</div>
+
+<script>
+function carregar() {
+  const antigo = document.getElementById('dados');
+  if (antigo) antigo.remove();
+  const s = document.createElement('script');
+  s.id = 'dados';
+  s.src = 'eventos.js?t=' + Date.now();
+  s.onload = desenhar;
+  s.onerror = () => { document.getElementById('vazio').style.display = 'block'; };
+  document.body.appendChild(s);
+}
+
+function desenhar() {
+  const eventos = window.EVENTOS || [];
+  const cartas = document.getElementById('cards');
+  const linhas = document.getElementById('linhas');
+  cartas.innerHTML = '';
+  linhas.innerHTML = '';
+  document.getElementById('vazio').style.display = eventos.length ? 'none' : 'block';
+
+  // Estado por subagente: o último evento de cada agente (ou de cada id, se houver).
+  const estado = {};
+  eventos.forEach(e => {
+    const chave = e.id || (e.sessao + '|' + e.agente);
+    estado[chave] = { agente: e.agente, tipo: e.tipo, quando: e.quando, sessao: e.sessao };
+  });
+
+  Object.values(estado).forEach(e => {
+    const rodando = e.tipo === 'SubagentStart';
+    const div = document.createElement('div');
+    div.className = 'card ' + (rodando ? 'rodando' : 'terminou');
+    div.innerHTML =
+      '<div class="nome"></div>' +
+      '<div class="estado">' + (rodando ? 'Rodando' : 'Terminou') + '</div>' +
+      '<div class="detalhe">Início ou fim: ' + e.quando + '</div>';
+    div.querySelector('.nome').textContent = e.agente;
+    cartas.appendChild(div);
+  });
+
+  eventos.slice().reverse().forEach(e => {
+    const tr = document.createElement('tr');
+    [e.quando, e.tipo === 'SubagentStart' ? 'Começou' : 'Terminou', e.agente, e.sessao].forEach(v => {
+      const td = document.createElement('td');
+      td.textContent = v;
+      tr.appendChild(td);
+    });
+    linhas.appendChild(tr);
+  });
+}
+
+carregar();
+setInterval(carregar, 2000);
+</script>
+</body>
+</html>

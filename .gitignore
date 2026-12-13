@@ -9,3 +9,7 @@ Projeto Blender/.obsidian/
 # Saídas geradas
 dist/
 *.zip
+
+# Dados gerados pelo painel dos subagentes
+.claude/painel/eventos.json
+.claude/painel/eventos.js
